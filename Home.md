@@ -1,5 +1,5 @@
 # Welcome to the Riddimgen wiki!
-> If you want to make riddim, why not make it easy? -R4KE 2019
+> If you want to make riddim, why not make it super easy? -R4KE 2019
 
 My goal is to make this a very advanced synthesizer and maybe turn this into a real plugin!
 
@@ -10,18 +10,18 @@ The variables are sorted in general settings and synth settings.
 ## All variables and their behaviour from the current version are listed below: 
 
 **General Settings**
+* `volume` Global loudness variable. Default value: 2.
 * `beatsPerMinute` Global speed variable. Default value: 140.
 * `extraWaitTime` Extra wait time within the synth's loop. Default value: 0.
 
 **Synth Settings**
-* lfo
-`How fast the synth's wobble, flanger and release are. Value needs to be above 0.`
-* pitch
-* release
-* samplerate
-* cutoffmultiplier
-* flanger depth
-* flanger decay
-* flanger feedback
-* flanger wavetype
+* `lfo` How fast the synth's wobble, flanger and release are. Value needs to be above 0.
+* `wtPitch` What pitch the synth will be. Default value: 28.
+* `wtRelease` How fast the synth will cut away. Default value: 0.7.
+* `fxSampleRate` The frequency of the bitcrusher effect. Default value: 2.
+* `fxCutoffMultiplier` The cutoff amount of the wobble effect. Default value: 0.24.
+* `fxFlangDepth ` The depth of the flanger effect. Default value: -2.
+* `fxFlangDecay` The height of the flanger effect. Default value: 2.
+* `fxFlangFeedback` Controls how intense the flanger effect will be. Default value: 0.7.
+* `fxFlangWavetype` Changes the wavetable type of the flanger effect. Default value: 3.
 
