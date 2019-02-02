@@ -15,7 +15,7 @@ The variables are sorted in general settings and synth settings.
 * `extraWaitTime` Extra wait time within the synth's loop. Default value: 0.
 
 **Synth Settings**
-* `lfo` How fast the synth's wobble, flanger and release are. Value needs to be above 0.
+* `lfo` How fast the synth's wobble, flanger and release are. Default value: 4.
 * `wtPitch` What pitch the synth will be. Default value: 28.
 * `wtRelease` How fast the synth will cut away. Default value: 0.7.
 * `fxSampleRate` The frequency of the bitcrusher effect. Default value: 2.
