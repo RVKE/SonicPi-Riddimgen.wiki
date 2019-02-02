@@ -22,6 +22,6 @@ The variables are sorted in general settings and synth settings.
 * `fxCutoffMultiplier` The cutoff amount of the wobble effect. Default value: 0.24.
 * `fxFlangDepth ` The depth of the flanger effect. Default value: -2.
 * `fxFlangDecay` The height of the flanger effect. Default value: 2.
-* `fxFlangFeedback` Controls how intense the flanger effect will be. Default value: 0.7.
+* `fxFlangFeedback` Controls how intense the flanger effect will yeet. Default value: 0.7.
 * `fxFlangWavetype` Changes the wavetable type of the flanger effect. Default value: 3.
 
