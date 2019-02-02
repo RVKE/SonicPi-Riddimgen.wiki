@@ -3,7 +3,7 @@
 
 My goal is to make this a very advanced synthesizer and maybe turn this into a real plugin!
 
-## How to use **yoi gen**
+## How to use **Yoi Gen**
 Change the values of the variables in the upper section of the script to change the synth.
 
 The variables are sorted in general settings and synth settings.
