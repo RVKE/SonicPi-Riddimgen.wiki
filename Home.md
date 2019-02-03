@@ -19,7 +19,7 @@ The variables are sorted in general settings and synth settings.
 * `wtPitch` What pitch the synth will be. Default value: 0.
 * `wtRelease` How fast the synth will cut away. Default value: 0.7.
 *  (new) `wtEnableX2` Enables a second square signal slightly detuned. Default value: 1
-*  (new)`wtDetuneMultiplier` Changes the detune amount of the second wavetable. Default value: 1.5
+*  (new)`wtDetuneMultiplier` Changes the detune amount of the x2 wavetable. Default value: 1.5
 * `fxSampleRate` The frequency of the bitcrusher effect. Default value: 2.
 * `fxCutoffMultiplier` The cutoff amount of the wobble effect. Default value: 0.24.
 * `fxFlangDepth ` The depth of the flanger effect. Default value: -2.
