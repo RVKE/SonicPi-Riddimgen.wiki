@@ -1,7 +1,4 @@
 # Welcome to the Riddimgen wiki!
-> If you want to make riddim, why not make it super easy? -R4KE 2019
-
-My goal is to make this a very advanced synthesizer and maybe turn this into a real plugin!
 
 ## How to use **Yoi Gen**
 Change the values of the variables in the upper section of the script to change the synth.
